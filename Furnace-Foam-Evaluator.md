@@ -1,0 +1,1 @@
+The Furnace Foam Evaluator computes the Furnace evaluation of dot placements on the Furnace foam. 
